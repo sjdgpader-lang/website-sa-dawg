@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding and RESPONSIVE viewport (page width = device width) -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title shown in the browser tab -->
+    <title>Home | Portfolio Website</title>
+
+    <!-- Base: all links open in the same tab by default -->
+    <base target="_self">
+
+    <!-- Metadata about the page (used by browsers and search engines) -->
+    <meta name="description" content="Portfolio of Jairuz Dale G. Pader, a Computer Science student.">
+    <meta name="keywords" content="HTML, CSS, JavaScript, Web Development, Computer Science, Portfolio">
+    <meta name="author" content="Jairuz Dale G. Pader">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#222222">
+
+    <!-- External resources: font, icons, stylesheet and tab icon -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <!-- EXTERNAL CSS: main styles, then responsive styles (media queries) -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+
+    <!-- Internal CSS: page background stays dark even when scrolling past the edges -->
+    <style>
+        html {
+            background-color: #222;
+        }
+    </style>
+
+    <!-- If JavaScript is off, do not show the loader -->
+    <noscript><style>.loader-overlay { display: none; }</style></noscript>
+
+    <!-- JavaScript: defer = runs after the page has loaded -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- HOW TO 7: Loader (spinner shown while the page loads) -->
+    <div class="loader-overlay" id="loader"><div class="loader"></div></div>
+
+    <!-- HOW TO 1: Scroll Indicator (progress bar at the top of the page) -->
+    <div class="progress-container"><div class="progress-bar" id="progress-bar"></div></div>
+
+    <!-- HOW TO 2: Scroll Back To Top button (appears after scrolling down) -->
+    <button type="button" class="scroll-top" id="scrollTopBtn" title="Go to top" aria-label="Go to top"><i class="fa-solid fa-arrow-up"></i></button>
+    <div class="hero-header" id="top">
+        <div class="wrapper">
+ 
+            <!-- HEADER: logo + navigation menu -->
+            <header>
+                <div class="logo">
+                    <i class="fa-solid fa-j"></i>
+                    <div class="logo-text">Jairuz Dale G. Pader</div>
+                </div>
+                <nav>
+                    <div class="togglebtn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <ul class="navlinks">
+                        <li><a href="Home.html" class="active">Home</a></li>
+                        <li><a href="About.html">About</a></li>
+                        <li><a href="Skills.html">Skills</a></li>
+                        <li><a href="Achievement.html">Achievements</a></li>
+                        <li><a href="Contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+ 
+            <!-- MAIN: hero section -->
+            <main>
+                <section class="container">
+                    <div class="hero-pic">
+                        <img src="images/3.jpg" alt="Profile Picture" id="profile-img" data-caption="Jairuz Dale G. Pader" title="Click to enlarge">
+                    </div>
+                    <div class="hero-text">
+                        <!-- INLINE CSS: style attribute -->
+                        <h5 style="letter-spacing: 1px;">Hi I'm a <span class="input">Computer Science Student</span></h5>
+                        <h1>Jairuz Dale G. Pader</h1>
+                        <p style="line-height: 1.8;">I&rsquo;m a Computer Science student with a growing passion for <span class="highlight">web development</span>
+                            and technology. I&rsquo;m interested in web development, programming,
+                            and understanding how technology works behind the scenes.
+                            Every project I build is an opportunity to learn something new
+                            and become a better developer.
+                        </p>
+                        <div class="btn-group">
+                            <a href="About.html" class="btn active">About Me</a>
+                            <a href="Contact.html" class="btn">Contact</a>
+                        </div>
+                        <div class="social">
+                            <!-- HOW TO 3: Tooltip (text shown on hover) -->
+                            <a href="https://www.facebook.com/share/19qQd8NR8B/?mibextid=wwXIfr" class="tooltip" data-tooltip="Facebook" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="https://www.instagram.com/j.s4inty?psln=MzU2NXE0dWM2enlt&amp;utm_source=qr" class="tooltip" data-tooltip="Instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </section>
+            </main>
+ 
+            <!-- FOOTER -->
+            <footer>
+                <p>&copy; 2026 Jairuz Dale G. Pader. All rights reserved.</p>
+                <!-- ID: unique id used as a link target and styled with #back-to-top -->
+                <p><a href="#top" id="back-to-top">Back to top</a></p>
+            </footer>
+ 
+        </div>
+    </div>
+    <!-- HOW TO 9: Modal Image (click the profile picture to enlarge it) -->
+    <div class="modal" id="image-modal">
+        <span class="modal-close" id="modal-close">&times;</span>
+        <img class="modal-content" id="modal-img" src="" alt="">
+        <p class="modal-caption" id="modal-caption"></p>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/3.0.0/typed.umd.js"></script>
+    <script>
+        var typed = new Typed(".input", {
+            strings: ["Computer Science Student", "Future WebDev", "Programmer"],
+            typeSpeed: 70,
+            backSpeed: 55,
+            loop: true
+        });
+    </script>
+</body>
+</html>
+ 
