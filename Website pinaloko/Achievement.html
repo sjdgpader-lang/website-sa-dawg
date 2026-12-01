@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding and RESPONSIVE viewport (page width = device width) -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title shown in the browser tab -->
+    <title>Achievements | Portfolio Website</title>
+
+    <!-- Base: all links open in the same tab by default -->
+    <base target="_self">
+
+    <!-- Metadata about the page (used by browsers and search engines) -->
+    <meta name="description" content="Achievements of Jairuz Dale G. Pader: NCII CSS certificate and Senior High School graduation.">
+    <meta name="keywords" content="Achievements, Certificates, NCII CSS, Senior High School">
+    <meta name="author" content="Jairuz Dale G. Pader">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#222222">
+
+    <!-- External resources: font, icons, stylesheet and tab icon -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <!-- EXTERNAL CSS: main styles, then responsive styles (media queries) -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+
+    <!-- INTERNAL CSS: styles for this page only -->
+    <style>
+        html {
+            background-color: #222;
+        }
+
+        .achievement {
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+        .achievement:hover {
+            border-top-color: #c25ac2;
+            box-shadow: 0 12px 30px rgba(130, 14, 130, 0.4);
+        }
+    </style>
+
+    <!-- If JavaScript is off, do not show the loader -->
+    <noscript><style>.loader-overlay { display: none; }</style></noscript>
+
+    <!-- JavaScript: defer = runs after the page has loaded -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- HOW TO 7: Loader (spinner shown while the page loads) -->
+    <div class="loader-overlay" id="loader"><div class="loader"></div></div>
+
+    <!-- HOW TO 1: Scroll Indicator (progress bar at the top of the page) -->
+    <div class="progress-container"><div class="progress-bar" id="progress-bar"></div></div>
+
+    <!-- HOW TO 2: Scroll Back To Top button (appears after scrolling down) -->
+    <button type="button" class="scroll-top" id="scrollTopBtn" title="Go to top" aria-label="Go to top"><i class="fa-solid fa-arrow-up"></i></button>
+    <div class="hero-header" id="top">
+        <div class="wrapper">
+ 
+            <!-- HEADER: logo + navigation menu -->
+            <header>
+                <div class="logo">
+                    <i class="fa-solid fa-j"></i>
+                    <div class="logo-text">ACHIEVEMENT</div>
+                </div>
+                <nav>
+                    <div class="togglebtn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <ul class="navlinks">
+                        <li><a href="Home.html">Home</a></li>
+                        <li><a href="About.html">About</a></li>
+                        <li><a href="Skills.html">Skills</a></li>
+                        <li><a href="Achievement.html" class="active">Achievements</a></li>
+                        <li><a href="Contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+ 
+            <!-- MAIN: list of achievements, each with its own photo gallery -->
+            <main>
+                <h1 class="page-title">Achievements</h1>
+                <p class="page-intro">Awards and Certificates I am proud of.</p>
+ 
+                <!-- BLOCK element (p) that contains INLINE elements (a) linking to IDs below -->
+                <p class="jump-links">Jump to: <a href="#ncii">NCII CSS</a> | <a href="#shs">Senior High School</a></p>
+ 
+                <section class="achievement-list">
+                    <article class="card achievement" id="ncii">
+                        <i class="fa-solid fa-trophy"></i>
+                        <h3>NCII CSS</h3>
+                        <p class="achievement-meta">St. Jude College of Midsayap / March 13 2026</p>
+                        <p class="read-more-text">This is the Time where all of my classmates and I passed the NCII CSS exam.
+                            with the help of our coach, we were able to pass the exam and get our NCII CSS certificate.
+                            all the hard work and dedication paid off and we were able to achieve our goal of getting our NCII CSS certificate.
+                            thanks to our coach Ma'am Rasel Ong and Sir Jay Sales for guiding us and helping us to achieve our goal.
+                        </p>
+                        <!-- HOW TO 11: Read More / Read Less -->
+                        <button type="button" class="read-more-btn">Read more</button>
+                        <!-- GALLERY: one <img> per picture. Add or remove lines as many as you want. -->
+                        <div class="gallery">
+                            <div class="gallery-item">
+                                <img src="achievement/1.jpg" alt="Picture with coach">
+                                <div class="overlay"><i class="fa-solid fa-magnifying-glass-plus"></i><span>View photo</span></div>
+                            </div>
+                            <div class="gallery-item">
+                                <img src="achievement/2.jpg" alt="Achievement 1 photo 2">
+                                <div class="overlay"><i class="fa-solid fa-magnifying-glass-plus"></i><span>View photo</span></div>
+                            </div>
+                            <div class="gallery-item">
+                                <img src="achievement/A3.jpg" alt="Achievement 1 photo 3">
+                                <div class="overlay"><i class="fa-solid fa-magnifying-glass-plus"></i><span>View photo</span></div>
+                            </div>
+                             <div class="gallery-item">
+                                <img src="achievement/4.jpg" alt="Achievement 3 photo 4">
+                                <div class="overlay"><i class="fa-solid fa-magnifying-glass-plus"></i><span>View photo</span></div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card achievement" id="shs">
+                        <i class="fa-solid fa-trophy"></i>
+                        <h3>Finishing My Senior High School</h3>
+                        <p class="achievement-meta">Pikit National High School / March 31, 2026</p>
+                        <p class="read-more-text"> I have successfully finished my Senior High School journey at Pikit National High School. This achievement represents the culmination 
+                            of years of hard work, dedication, and learning. I am proud of what I have accomplished and grateful for the support I received from
+                         my teachers, classmates, and family.</p>
+                        <button type="button" class="read-more-btn">Read more</button>
+                        <!-- GALLERY: one <img> per picture. Add or remove lines as many as you want. -->
+                        <div class="gallery">
+                            <div class="gallery-item">
+                                <img src="achievement/A4.jpg" alt="Achievement 2 photo 1">
+                                <div class="overlay"><i class="fa-solid fa-magnifying-glass-plus"></i><span>View photo</span></div>
+                            </div>
+                            <div class="gallery-item">
+                                <img src="achievement/A2.jpg" alt="Achievement 2 photo 2">
+                                <div class="overlay"><i class="fa-solid fa-magnifying-glass-plus"></i><span>View photo</span></div>
+                            </div>
+                        </div>
+                    </article>
+                </section>
+            </main>
+ 
+            <!-- HOW TO 6: Lightbox slideshow (full size photo with previous / next arrows) -->
+            <div class="lightbox" id="lightbox">
+                <span class="lightbox-close">&times;</span>
+                <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous photo">&#10094;</button>
+                <img src="" alt="Enlarged achievement photo">
+                <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next photo">&#10095;</button>
+                <p class="lightbox-count" id="lightbox-count"></p>
+            </div>
+ 
+            <!-- FOOTER -->
+            <footer>
+                <p>&copy; 2026 Jairuz Dale G. Pader. All rights reserved.</p>
+                <!-- ID: unique id used as a link target and styled with #back-to-top -->
+                <p><a href="#top" id="back-to-top">Back to top</a></p>
+            </footer>
+ 
+        </div>
+    </div>
+</body>
+</html>
+ 
