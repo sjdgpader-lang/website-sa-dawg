@@ -33,18 +33,19 @@
         top:0;
     }
     nav .navlinks{
-        position: absolute;
+        position: fixed;
         top: 110px;
-        right: -100%;
-        bottom: 0;
+        right: 0;
         width: 60%;
-        height: 100vh;
+        height: calc(100vh - 110px);
         background-color: #222;
         z-index: 3;
         box-shadow: 5px 13px 30px rgba(0, 0, 0, 0.1);
-        transition: 0.5s;
         padding: 25px 0px;
-       
+        /* gitago sa gawas sa screen pero dili mo-stretch sa page */
+        transform: translateX(110%);
+        visibility: hidden;
+        transition: transform 0.5s, visibility 0.5s;
     }
     nav .navlinks li{
         display: block;
@@ -55,7 +56,8 @@
        text-align: center;
     }
     nav .navlinks.open{
-        right: 0;
+        transform: translateX(0);
+        visibility: visible;
     }
 }
 @media(max-width:768px)
